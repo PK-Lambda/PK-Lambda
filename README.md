@@ -1,4 +1,4 @@
-## Kia Ora there 👋
+## Kia Ora 👋
 
 ```yaml
 
